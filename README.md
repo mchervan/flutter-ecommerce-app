@@ -4,8 +4,8 @@
 
 * **Nama**: MOCHAMAD ERVAN
 * **NIM**: 2205101111
-* **Mata Kuliah**: Pemrograman Mobile / Flutter
-* **Jenis Tugas**: Tugas Kuliah – Proyek Aplikasi Mobile
+* **Mata Kuliah**: Pemrogramanan Bergerak
+* **Jenis Tugas**: Tugas UTS dan UAS – Proyek Aplikasi Mobile
 
 ---
 
